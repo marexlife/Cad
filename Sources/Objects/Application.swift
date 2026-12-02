@@ -1,18 +1,18 @@
-class Application {
+public class Application {
     var running: Bool = true
     var objects: [Updatable] = []
 
-    init(objects: [Updatable]) {
+    public init(objects: [Updatable]) {
         self.objects = objects
     }
 
-    func run() {
+    public func run() {
         while running {
             updateObjects()
         }
     }
 
-    func updateObjects() {
+    public func updateObjects() {
         for updatableObject in objects {
             updatableObject.update()
         }
