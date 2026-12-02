@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.20)
-project(Main LANGUAGES Swift)
+project(Main)
 
 add_executable(${PROJECT_NAME}
     Main.swift

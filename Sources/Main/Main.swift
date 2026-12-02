@@ -1,7 +1,7 @@
 import Objects
 
 let app = Application(objects: [
-    Window(title: "App", x: 100, y: 100, width: 100, height: 100)
+    Window(title: "App", x: 500, y: 500, width: 1500, height: 200)
 ])
 
 app.run()
