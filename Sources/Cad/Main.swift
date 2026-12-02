@@ -1,5 +1,5 @@
 func main() {
-    var app = Application(objects: [
+    let app = Application(objects: [
         Window()
     ])
 
