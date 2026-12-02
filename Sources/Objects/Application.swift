@@ -1,6 +1,6 @@
 import Base
 
-public class Application {
+public class Application: Parent {
     var running: Bool = true
     var objects: [Updatable] = []
 
@@ -16,7 +16,11 @@ public class Application {
 
     public func updateObjects() {
         for updatableObject in objects {
-            updatableObject.update()
+            updatableObject.update(parent: self)
         }
+    }
+
+    public func quit() {
+        running = false
     }
 }

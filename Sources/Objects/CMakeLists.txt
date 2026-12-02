@@ -5,6 +5,7 @@ add_library(${PROJECT_NAME}
     Application.swift
     Events.swift
     Window.swift
+    Parent.swift
 )
 
 target_link_libraries(${PROJECT_NAME} PUBLIC
