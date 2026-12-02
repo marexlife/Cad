@@ -1,3 +1,5 @@
+import Base
+
 public class Application {
     var running: Bool = true
     var objects: [Updatable] = []

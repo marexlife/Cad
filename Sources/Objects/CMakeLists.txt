@@ -10,3 +10,7 @@ add_library(${PROJECT_NAME}
 target_link_libraries(${PROJECT_NAME} PUBLIC
     Base
 )
+
+target_compile_options(${PROJECT_NAME} PUBLIC
+    "$<$<COMPILE_LANGUAGE:Swift>:-cxx-interoperability-mode=default>"
+)
