@@ -2,7 +2,10 @@ cmake_minimum_required(VERSION 3.20)
 project(Base)
 
 add_library(${PROJECT_NAME}
-    RawWindow.cpp
+    Application.cpp
+    Application.hpp
+    SDL.hpp
+    SDL.cpp
 )
 
 target_link_libraries(${PROJECT_NAME} PUBLIC

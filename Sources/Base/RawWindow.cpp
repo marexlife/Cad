@@ -1,44 +1,19 @@
-#include "RawWindow.h"
-#include "SDL.h"
-#include "SDL_events.h"
-#include "SDL_render.h"
+#include "RawWindow.hpp"
+#include "RawRenderer.hpp"
+#include "SDL_video.h"
+#include <stdexcept>
 
-#include <SDL_video.h>
-#include <SDL_platform.h>
-#include <cstdlib>
-#include <iostream>
-#include <print>
-
-RawWindow::RawWindow(const char *title, int width, int height) {
-    if (SDL_Init(SDL_INIT_EVERYTHING)) {
-        std::println(std::cerr, "Failed to init SDL");
-        return;
+RawWindow::RawWindow(Session &session, const char *title)
+    : window(SDL_CreateWindow(title, SDL_WINDOWPOS_CENTERED,
+                              SDL_WINDOWPOS_CENTERED, SDL_WINDOW_MAXIMIZED,
+                              SDL_WINDOW_MAXIMIZED, 0)) {
+    if (!window) [[unlikely]] {
+        throw std::runtime_error("window could not be created");
     }
-    
-    window = SDL_CreateWindow(title, SDL_WINDOWPOS_CENTERED, SDL_WINDOWPOS_CENTERED, width, height, 0);
-    renderer = SDL_CreateRenderer(window, 0, 0);
 
-    SDL_MaximizeWindow(window);
+    windowId = session.addWindow(*this);
 }
 
-void RawWindow::update() {
-    SDL_Event event;
+void quit() {}
 
-    while (SDL_PollEvent(&event)) {
-      switch (event.type) {
-      case SDL_WINDOWEVENT_CLOSE:
-        quitRequested = true;
-        break;
-      default:
-        break;
-      }
-    }
-}
-
-bool RawWindow::getIsQuitRequested() const {return quitRequested; }
-
-RawWindow::~RawWindow() {
-    SDL_DestroyRenderer(renderer);
-    SDL_DestroyWindow(window);
-    SDL_Quit();
-}
+RawWindow::~RawWindow() { SDL_DestroyWindow(window); }
