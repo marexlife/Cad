@@ -2,10 +2,9 @@ cmake_minimum_required(VERSION 3.20)
 project(Base)
 
 add_library(${PROJECT_NAME}
-    Application.cpp
-    Application.hpp
-    SDL.hpp
-    SDL.cpp
+    Renderer.cpp
+    Window.cpp
+    Session.cpp
 )
 
 target_link_libraries(${PROJECT_NAME} PRIVATE

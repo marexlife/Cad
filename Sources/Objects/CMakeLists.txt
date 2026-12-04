@@ -2,9 +2,13 @@ cmake_minimum_required(VERSION 3.30)
 project(Objects)
 
 add_library(${PROJECT_NAME}
-    Events.swift
+    Guid.swift
+    Application.swift
     Window.swift
-    Parent.swift
+    Session.swift
+    Object.swift
+    Renderer.swift
+    Updatable.swift
 )
 
 target_link_libraries(${PROJECT_NAME} PUBLIC

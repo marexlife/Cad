@@ -1,7 +1,5 @@
-public class Window: Updatable {
-    public init() {}
+import Base
 
-    public func update(parent: Parent) {
-
-    }
+public class Window {
+    private var rawWindow = Raw.Window("Window")
 }

@@ -1,5 +1,5 @@
 module Base {
-    header "RawSession.hpp"
-    header "RawRenderer.hpp"
-    header "RawWindow.hpp"
+    header "Session.hpp"
+    header "Renderer.hpp"
+    header "Window.hpp"
 }

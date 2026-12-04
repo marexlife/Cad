@@ -1,9 +1,10 @@
-#include "RawRenderer.hpp"
-#include "RawWindow.hpp"
+#include "Renderer.hpp"
+#include "Window.hpp"
 #include "SDL_render.h"
 #include <stdexcept>
 
-RawRenderer::RawRenderer(RawWindow &window)
+namespace Raw {
+Renderer::Renderer(Window &window)
     : renderer(SDL_CreateRenderer(window.value(), -1, 0)) {
     if (!renderer) [[unlikely]] {
         throw std::runtime_error("failed to create renderer");
@@ -12,4 +13,5 @@ RawRenderer::RawRenderer(RawWindow &window)
     SDL_SetRenderDrawColor(renderer, 255, 255, 255, 255);
 }
 
-RawRenderer::~RawRenderer() { SDL_DestroyRenderer(renderer); }
+Renderer::~Renderer() { SDL_DestroyRenderer(renderer); }
+}
