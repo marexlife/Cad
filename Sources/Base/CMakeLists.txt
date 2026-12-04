@@ -8,7 +8,7 @@ add_library(${PROJECT_NAME}
     SDL.cpp
 )
 
-target_link_libraries(${PROJECT_NAME} PUBLIC
+target_link_libraries(${PROJECT_NAME} PRIVATE
     SDL2::SDL2
 )
 

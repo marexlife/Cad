@@ -1,6 +1,5 @@
 module Base {
-    header "Application.hpp"
-    header "SDL.hpp"
+    header "RawSession.hpp"
     header "RawRenderer.hpp"
     header "RawWindow.hpp"
 }
