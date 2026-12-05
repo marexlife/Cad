@@ -1,13 +1,17 @@
-public class Child {
-    public required init(host: Host, guid: Guid) {
+open class Child: Controlling, Updating {
+    var host: Host
+    var guid: Guid
+
+    public init(host: Host, guid: Guid) {
+        self.host = host
+        self.guid = guid
+    }
+
+    open func update() {
 
     }
 
-    public func update() {
-
-    }
-
-    public func quit() {
+    open func quit() {
 
     }
 }

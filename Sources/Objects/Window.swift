@@ -1,14 +1,9 @@
 import Hierarchy
 import Media
 
-public class Window {
-    public init() {
-        rawWindow = Media.Window(windowName)
+public class Window: Child {
+    public override func update() {
     }
 
-    public func update() {
-    }
-
-    private var rawWindow: Media.Window
-    private let windowName = "Window"
+    private var rawWindow = Media.Window("Window")
 }

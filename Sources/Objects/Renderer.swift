@@ -1,7 +1,7 @@
 import Hierarchy
 import Media
 
-public class Renderer {
+public class Renderer: Updating {
     private var rawRenderer: Media.Renderer
 
     public init(window: inout Media.Window) {

@@ -1,4 +1,8 @@
-public class Host {
+open class Host: Controlling, Updating {
+    public init() {
+        children = [:]
+    }
+
     public func nextGuid() -> Guid {
         return Guid(keys: children)
     }
@@ -7,13 +11,13 @@ public class Host {
         children[guid] = object
     }
 
-    public func update() {
+    open func update() {
         for child in children.values {
             child.update()
         }
     }
 
-    public func quit() {
+    open func quit() {
         children.removeAll()
     }
 
@@ -21,5 +25,5 @@ public class Host {
         children.removeValue(forKey: target)
     }
 
-    private var children: [Guid: Child] = [:]
+    private var children: [Guid: Child]
 }
