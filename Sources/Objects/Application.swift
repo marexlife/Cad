@@ -14,5 +14,5 @@ public class Application: Host {
     }
 
     private var shouldRun: Bool = true
-    private let session = Base.Session()
+    private let session = Media.Session()
 }

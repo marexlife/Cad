@@ -1,10 +1,10 @@
 import Base
 
 public class Renderer: Updatable {
-    private var rawRenderer: Base.Renderer
+    private var rawRenderer: Media.Renderer
 
-    public init(window: inout Base.Window) {
-        rawRenderer = Base.Renderer(&window)
+    public init(window: inout Media.Window) {
+        rawRenderer = Media.Renderer(&window)
     }
 
     public func update() {
