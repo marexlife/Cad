@@ -1,11 +1,7 @@
 import Hierarchy
 import Media
 
-public class Application: Host {
-    public override init() {
-        session = Media.Session()
-    }
-
+public class GuiApp: Host {
     public func run() {
         while shouldRun {
             update()
@@ -19,6 +15,6 @@ public class Application: Host {
         shouldRun = false
     }
 
-    private var session: Media.Session
+    private var session: Session = Session()
     private var shouldRun: Bool = true
 }
