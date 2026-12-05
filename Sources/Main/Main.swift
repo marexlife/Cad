@@ -1,1 +1,3 @@
 import Objects
+
+Application().run()

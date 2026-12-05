@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.30)
-project(Objects)
+project(Cady)
 
 add_library(${PROJECT_NAME}
     Application.swift
