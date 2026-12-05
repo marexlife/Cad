@@ -2,7 +2,7 @@ import Base
 
 public class Application: Host {
     public func run() {
-        createWindow()
+        addWindow()
 
         while shouldRun {
             update()

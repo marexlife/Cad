@@ -2,4 +2,6 @@ module Base {
     header "Session.hpp"
     header "Renderer.hpp"
     header "Window.hpp"
+    header "EventType.hpp"
+    header "Event.hpp"
 }

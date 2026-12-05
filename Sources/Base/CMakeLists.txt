@@ -5,6 +5,7 @@ add_library(${PROJECT_NAME}
     Renderer.cpp
     Window.cpp
     Session.cpp
+    Event.cpp
 )
 
 target_link_libraries(${PROJECT_NAME} PRIVATE

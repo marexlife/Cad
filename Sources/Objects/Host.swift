@@ -1,7 +1,7 @@
 public class Host: Object, Updatable {
     public init() {}
 
-    public func createWindow() {
+    public func addWindow() {
         let guid = Guid()
         let window = Window(host: self, guid: guid)
         windows[guid] = window

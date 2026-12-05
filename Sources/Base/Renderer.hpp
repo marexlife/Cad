@@ -2,7 +2,7 @@
 
 struct SDL_Renderer;
 
-namespace Base {
+namespace Media {
 class Window;
 
 class Renderer {
@@ -14,4 +14,4 @@ public:
 private:
   SDL_Renderer *renderer;
 };
-} // namespace Base
+} // namespace Media
