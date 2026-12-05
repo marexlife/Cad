@@ -1,4 +1,4 @@
-module Base {
+module Media {
     header "Session.hpp"
     header "Renderer.hpp"
     header "Window.hpp"
