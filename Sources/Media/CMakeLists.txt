@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.20)
-project(Base)
+project(Media)
 
 add_library(${PROJECT_NAME}
     Renderer.cpp
