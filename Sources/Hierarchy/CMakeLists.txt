@@ -7,4 +7,5 @@ add_library(${PROJECT_NAME}
     Host.swift
     Controlling.swift
     Child.swift
+    Object.swift
 )

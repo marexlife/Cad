@@ -1,3 +1,5 @@
 import Gui
 
-Application().run()
+var app = Application()
+
+app.run()

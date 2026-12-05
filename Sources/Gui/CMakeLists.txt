@@ -3,8 +3,6 @@ project(Gui)
 
 add_library(${PROJECT_NAME}
     Application.swift
-    Renderer.swift
-    Session.swift
     Window.swift
 )
 

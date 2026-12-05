@@ -1,10 +1,9 @@
 #include "Renderer.hpp"
+#include "Frame.hpp"
 #include "SDL_render.h"
-#include "Window.hpp"
 #include <stdexcept>
 
-namespace Media {
-Renderer::Renderer(Window *window)
+Renderer::Renderer(Frame *window)
     : renderer(SDL_CreateRenderer(window->window, -1, 0)) {
   if (!renderer) [[unlikely]] {
     throw std::runtime_error("failed to create renderer");
@@ -14,4 +13,3 @@ Renderer::Renderer(Window *window)
 }
 
 Renderer::~Renderer() { SDL_DestroyRenderer(renderer); }
-} // namespace Media

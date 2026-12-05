@@ -3,7 +3,6 @@
 #include "SDL_video.h"
 #include <optional>
 
-namespace Media {
 static std::optional<EventType> toEventType(SDL_Event &event);
 
 std::optional<EventType> pollEvent() {
@@ -28,4 +27,3 @@ static std::optional<EventType> toEventType(SDL_Event &event) {
     return std::nullopt;
   }
 }
-} // namespace Media

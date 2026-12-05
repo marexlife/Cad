@@ -3,7 +3,7 @@ project(Media)
 
 add_library(${PROJECT_NAME}
     Renderer.cpp
-    Window.cpp
+    Frame.cpp
     Session.cpp
     Event.cpp
 )

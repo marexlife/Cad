@@ -2,16 +2,14 @@
 
 struct SDL_Renderer;
 
-namespace Media {
-class Window;
+class Frame;
 
 class Renderer {
 public:
-  explicit Renderer(Window *window);
+  explicit Renderer(Frame *window);
 
   ~Renderer();
 
 private:
   SDL_Renderer *renderer;
 };
-} // namespace Media

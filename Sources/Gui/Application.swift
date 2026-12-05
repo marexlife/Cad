@@ -1,9 +1,9 @@
 import Hierarchy
 import Media
 
-public class Application: Controlling, Updating {
-    public init() {
-        session = Session()
+public class Application: Host {
+    public override init() {
+        session = Media.Session()
     }
 
     public func run() {
@@ -12,14 +12,13 @@ public class Application: Controlling, Updating {
         }
     }
 
-    public func update() {
-        session.update()
+    public override func update() {
     }
 
-    public func quit() {
+    public override func quit() {
         shouldRun = false
     }
 
-    private var session: Session
+    private var session: Media.Session
     private var shouldRun: Bool = true
 }

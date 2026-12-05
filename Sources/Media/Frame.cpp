@@ -1,9 +1,8 @@
-#include "Window.hpp"
+#include "Frame.hpp"
 #include "SDL_video.h"
 #include <stdexcept>
 
-namespace Media {
-Window::Window(const char *title)
+Frame::Frame(const char *title)
     : window(SDL_CreateWindow(title, SDL_WINDOWPOS_CENTERED,
                               SDL_WINDOWPOS_CENTERED, SDL_WINDOW_MAXIMIZED,
                               SDL_WINDOW_MAXIMIZED, 0)) {
@@ -14,5 +13,4 @@ Window::Window(const char *title)
   SDL_ShowWindow(window);
 }
 
-Window::~Window() { SDL_DestroyWindow(window); }
-} // namespace Media
+Frame::~Frame() { SDL_DestroyWindow(window); }
