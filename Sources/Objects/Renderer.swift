@@ -1,6 +1,7 @@
-import Base
+import Hierarchy
+import Media
 
-public class Renderer: Updatable {
+public class Renderer {
     private var rawRenderer: Media.Renderer
 
     public init(window: inout Media.Window) {
