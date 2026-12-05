@@ -6,7 +6,7 @@ using Id = std::uint32_t;
 
 class RawWindow;
 
-namespace Raw {
+namespace Base {
   class Session {
     public:
       Session();

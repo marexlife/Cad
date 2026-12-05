@@ -2,16 +2,16 @@
 
 struct SDL_Renderer;
 
-namespace Raw {
+namespace Base {
 class Window;
 
 class Renderer {
-  public:
-    explicit Renderer(Window &window);
+public:
+  explicit Renderer(Window *window);
 
-    ~Renderer();
+  ~Renderer();
 
-  private:
-    SDL_Renderer *renderer;
+private:
+  SDL_Renderer *renderer;
 };
-}
+} // namespace Base

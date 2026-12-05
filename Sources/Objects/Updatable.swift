@@ -1,3 +1,3 @@
 public protocol Updatable {
-    func update(object: Object)
+    func update()
 }

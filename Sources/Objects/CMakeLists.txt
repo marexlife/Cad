@@ -5,10 +5,10 @@ add_library(${PROJECT_NAME}
     Guid.swift
     Application.swift
     Window.swift
-    Session.swift
     Object.swift
     Renderer.swift
     Updatable.swift
+    Host.swift
 )
 
 target_link_libraries(${PROJECT_NAME} PUBLIC
