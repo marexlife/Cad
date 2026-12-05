@@ -2,6 +2,7 @@ cmake_minimum_required(VERSION 3.30)
 project(Cady)
 
 add_library(${PROJECT_NAME}
+    Cady.swift
     Application.swift
     Renderer.swift
     Session.swift
